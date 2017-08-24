@@ -1,0 +1,3 @@
+Welcome to the SocialConnect wiki!
+This project is very basic social network site. It focuses mainly on concepts of Social Networking.
+The web application has features like posting status, add friend, remove friend, message, view other profile, close account, video uploading, profile-image updating, commenting, liking the post, getting and sending friend requests, updating password, updating account. 
